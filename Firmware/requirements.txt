@@ -1,0 +1,4 @@
+opencv-python>=4.9.0
+pyzbar>=0.1.9
+gpiozero>=2.0.1
+rplidar-roboticia>=0.9.5
